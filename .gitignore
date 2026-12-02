@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+.env
+
+# VS Code
+.vscode/
+
+# Persian academic reports
+reports/
+
+# Original dataset
+data/raw/vehicles.csv
+
+# Previous analysis archive
+Automotive_Fuel_Economy_Archive.ipynb
+
+# Temporary files
+*.tmp
+Thumbs.db
+.DS_Store
